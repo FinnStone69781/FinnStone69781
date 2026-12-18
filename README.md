@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hey there, I'm FinnStone69781
 
-<!--
-**FinnStone69781/FinnStone69781** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ctrl+C, Ctrl+V enthusiast. Security researcher.
 
-Here are some ideas to get you started:
+> Hey folks! Android developer • C++ • learning Slovak • language learning 💻
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### A few things about me
+
+- 💬 Ask me about self-hosting
+- 🎯 Interested in databases and distributed systems
+- 🔭 Currently building a weekend experiment
+
+### What I'm up to
+
+- 📚 Learning C and Rust
+- 📍 Around Valencia Spain
+
+### Daily drivers
+
+- `OCaml`
+- `Java`
+- `PHP`
+- `C#`
+- `Scala`
+
+### Beyond code
+
+- Loves astronomy
+- A firm believer in good documentation
+
+### Spoken languages
+
+- Native Greek, fluent Korean
+
+_Thanks for reading — feel free to look around._
+
+---
+
+_Premature optimization is the root of all evil. — Donald Knuth_
